@@ -1,4 +1,4 @@
-# Variational Quantum Eigensolver, two ways
+# Variational Quantum Eigensolver
 
 Two independent implementations of the Variational Quantum Eigensolver (VQE). Both find ground-state energies on an exact statevector simulator:
 
