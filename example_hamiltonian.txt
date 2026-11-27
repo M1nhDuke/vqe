@@ -1,0 +1,7 @@
+# 2-qubit H2 at 0.735 A (parity mapping, two-qubit reduction), electronic energy only.
+# One term per line: coefficient, Pauli string. Rightmost character is qubit 0.
+-1.052373245772859  II
+ 0.39793742484318045 IZ
+-0.39793742484318045 ZI
+-0.01128010425623538 ZZ
+ 0.18093119978423156 XX

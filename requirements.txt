@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+pyscf
+h5py<3.16  # pyscf dependency; 3.16's _npystrings DLL is blocked by Windows Smart App Control
+qiskit
+qiskit-nature
+qiskit-algorithms
